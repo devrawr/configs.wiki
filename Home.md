@@ -6,4 +6,4 @@ Please read the following to get started with `configs`:
   * [maven](https://github.com/devrawr/configs/wiki/gradle)
 
 * Basic Configuration Loading/Creating
-  * [gson/json](https://github.com/devrawr/commands/wiki/gson) - How to create, define and register commands for the Bukkit module.
+  * [gson/json](https://github.com/devrawr/configs/wiki/gson) - How to create, define and register commands for the Bukkit module.
